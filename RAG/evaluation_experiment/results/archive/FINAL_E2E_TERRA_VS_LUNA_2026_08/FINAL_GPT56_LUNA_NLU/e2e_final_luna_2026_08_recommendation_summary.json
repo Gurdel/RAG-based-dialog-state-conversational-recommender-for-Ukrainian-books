@@ -1,0 +1,437 @@
+{
+  "recommendation_turns": 91,
+  "book_placements": 423,
+  "unique_book_ids": 219,
+  "unique_works": 214,
+  "unique_work_ratio": 0.5059101654846335,
+  "unique_authors": 188,
+  "unique_categories": 117,
+  "intra_list_duplicate_works": 0,
+  "repeated_works_across_turns_in_same_scenario": 0,
+  "retrieval_types": {
+    "hybrid": 56,
+    "semantic": 9,
+    "similar_book": 12,
+    "author": 1,
+    "sql": 1,
+    "profile": 12
+  },
+  "by_scenario": {
+    "S03_category_sql": {
+      "recommendation_turns": 1,
+      "book_placements": 5,
+      "unique_works": 5,
+      "unique_work_ratio": 1.0,
+      "unique_authors": 5,
+      "unique_categories": 6
+    },
+    "S04_author_sql": {
+      "recommendation_turns": 1,
+      "book_placements": 5,
+      "unique_works": 5,
+      "unique_work_ratio": 1.0,
+      "unique_authors": 15,
+      "unique_categories": 17
+    },
+    "S05_type_language_year": {
+      "recommendation_turns": 1,
+      "book_placements": 5,
+      "unique_works": 5,
+      "unique_work_ratio": 1.0,
+      "unique_authors": 4,
+      "unique_categories": 9
+    },
+    "S06_page_limit": {
+      "recommendation_turns": 1,
+      "book_placements": 5,
+      "unique_works": 5,
+      "unique_work_ratio": 1.0,
+      "unique_authors": 6,
+      "unique_categories": 19
+    },
+    "S07_period_filter": {
+      "recommendation_turns": 1,
+      "book_placements": 5,
+      "unique_works": 5,
+      "unique_work_ratio": 1.0,
+      "unique_authors": 4,
+      "unique_categories": 9
+    },
+    "S08_semantic_theme": {
+      "recommendation_turns": 1,
+      "book_placements": 5,
+      "unique_works": 5,
+      "unique_work_ratio": 1.0,
+      "unique_authors": 5,
+      "unique_categories": 8
+    },
+    "S09_semantic_mood": {
+      "recommendation_turns": 1,
+      "book_placements": 5,
+      "unique_works": 5,
+      "unique_work_ratio": 1.0,
+      "unique_authors": 6,
+      "unique_categories": 9
+    },
+    "S10_hybrid_author_theme": {
+      "recommendation_turns": 1,
+      "book_placements": 5,
+      "unique_works": 5,
+      "unique_work_ratio": 1.0,
+      "unique_authors": 15,
+      "unique_categories": 10
+    },
+    "S11_hybrid_category_mood": {
+      "recommendation_turns": 1,
+      "book_placements": 5,
+      "unique_works": 5,
+      "unique_work_ratio": 1.0,
+      "unique_authors": 9,
+      "unique_categories": 16
+    },
+    "S12_similar_book": {
+      "recommendation_turns": 1,
+      "book_placements": 5,
+      "unique_works": 5,
+      "unique_work_ratio": 1.0,
+      "unique_authors": 5,
+      "unique_categories": 7
+    },
+    "S13_similar_author_current_behavior": {
+      "recommendation_turns": 1,
+      "book_placements": 5,
+      "unique_works": 5,
+      "unique_work_ratio": 1.0,
+      "unique_authors": 16,
+      "unique_categories": 15
+    },
+    "S17_recommend_then_like_context": {
+      "recommendation_turns": 1,
+      "book_placements": 5,
+      "unique_works": 5,
+      "unique_work_ratio": 1.0,
+      "unique_authors": 5,
+      "unique_categories": 8
+    },
+    "S21_broad_clarification": {
+      "recommendation_turns": 2,
+      "book_placements": 9,
+      "unique_works": 9,
+      "unique_work_ratio": 1.0,
+      "unique_authors": 14,
+      "unique_categories": 22
+    },
+    "S25_profile_after_like": {
+      "recommendation_turns": 1,
+      "book_placements": 5,
+      "unique_works": 5,
+      "unique_work_ratio": 1.0,
+      "unique_authors": 5,
+      "unique_categories": 7
+    },
+    "S28_unsupported_negative_constraint": {
+      "recommendation_turns": 1,
+      "book_placements": 5,
+      "unique_works": 5,
+      "unique_work_ratio": 1.0,
+      "unique_authors": 5,
+      "unique_categories": 6
+    },
+    "S29_unsupported_price_availability": {
+      "recommendation_turns": 1,
+      "book_placements": 5,
+      "unique_works": 5,
+      "unique_work_ratio": 1.0,
+      "unique_authors": 3,
+      "unique_categories": 8
+    },
+    "S30_explanation_request_not_implemented": {
+      "recommendation_turns": 1,
+      "book_placements": 5,
+      "unique_works": 5,
+      "unique_work_ratio": 1.0,
+      "unique_authors": 12,
+      "unique_categories": 9
+    },
+    "S31_manual_tigrolovy_chorna_rada_repaired_flow": {
+      "recommendation_turns": 3,
+      "book_placements": 15,
+      "unique_works": 15,
+      "unique_work_ratio": 1.0,
+      "unique_authors": 13,
+      "unique_categories": 14
+    },
+    "S32_requested_count_long_session": {
+      "recommendation_turns": 9,
+      "book_placements": 46,
+      "unique_works": 46,
+      "unique_work_ratio": 1.0,
+      "unique_authors": 64,
+      "unique_categories": 45
+    },
+    "S33_author_disambiguation_repaired_context": {
+      "recommendation_turns": 2,
+      "book_placements": 5,
+      "unique_works": 5,
+      "unique_work_ratio": 1.0,
+      "unique_authors": 8,
+      "unique_categories": 9
+    },
+    "S34_count_sql_classic_prose": {
+      "recommendation_turns": 1,
+      "book_placements": 4,
+      "unique_works": 4,
+      "unique_work_ratio": 1.0,
+      "unique_authors": 4,
+      "unique_categories": 6
+    },
+    "S35_count_semantic_war_memory": {
+      "recommendation_turns": 1,
+      "book_placements": 6,
+      "unique_works": 6,
+      "unique_work_ratio": 1.0,
+      "unique_authors": 6,
+      "unique_categories": 9
+    },
+    "S36_count_similar_book": {
+      "recommendation_turns": 1,
+      "book_placements": 2,
+      "unique_works": 2,
+      "unique_work_ratio": 1.0,
+      "unique_authors": 2,
+      "unique_categories": 3
+    },
+    "S37_count_author_books": {
+      "recommendation_turns": 1,
+      "book_placements": 3,
+      "unique_works": 3,
+      "unique_work_ratio": 1.0,
+      "unique_authors": 7,
+      "unique_categories": 5
+    },
+    "S38_count_upper_clamp": {
+      "recommendation_turns": 1,
+      "book_placements": 20,
+      "unique_works": 20,
+      "unique_work_ratio": 1.0,
+      "unique_authors": 18,
+      "unique_categories": 13
+    },
+    "S39_count_lower_clamp": {
+      "recommendation_turns": 1,
+      "book_placements": 1,
+      "unique_works": 1,
+      "unique_work_ratio": 1.0,
+      "unique_authors": 1,
+      "unique_categories": 2
+    },
+    "S40_repaired_classic_prose_morphology": {
+      "recommendation_turns": 1,
+      "book_placements": 5,
+      "unique_works": 5,
+      "unique_work_ratio": 1.0,
+      "unique_authors": 5,
+      "unique_categories": 6
+    },
+    "S43_book_focus_then_feedback_then_author": {
+      "recommendation_turns": 2,
+      "book_placements": 3,
+      "unique_works": 3,
+      "unique_work_ratio": 1.0,
+      "unique_authors": 2,
+      "unique_categories": 7
+    },
+    "S44_progressive_constraints_with_count": {
+      "recommendation_turns": 4,
+      "book_placements": 15,
+      "unique_works": 15,
+      "unique_work_ratio": 1.0,
+      "unique_authors": 14,
+      "unique_categories": 24
+    },
+    "S45_no_profile_default_count": {
+      "recommendation_turns": 1,
+      "book_placements": 5,
+      "unique_works": 5,
+      "unique_work_ratio": 1.0,
+      "unique_authors": 5,
+      "unique_categories": 7
+    },
+    "S46_profile_after_like_count": {
+      "recommendation_turns": 1,
+      "book_placements": 5,
+      "unique_works": 5,
+      "unique_work_ratio": 1.0,
+      "unique_authors": 5,
+      "unique_categories": 7
+    },
+    "S49_semantic_plus_count_and_followup_like": {
+      "recommendation_turns": 2,
+      "book_placements": 7,
+      "unique_works": 7,
+      "unique_work_ratio": 1.0,
+      "unique_authors": 10,
+      "unique_categories": 13
+    },
+    "S51_cold_start_with_filters": {
+      "recommendation_turns": 1,
+      "book_placements": 5,
+      "unique_works": 5,
+      "unique_work_ratio": 1.0,
+      "unique_authors": 5,
+      "unique_categories": 11
+    },
+    "S52_unresolved_author_with_valid_category": {
+      "recommendation_turns": 1,
+      "book_placements": 5,
+      "unique_works": 5,
+      "unique_work_ratio": 1.0,
+      "unique_authors": 1,
+      "unique_categories": 2
+    },
+    "S53_recommendation_history": {
+      "recommendation_turns": 1,
+      "book_placements": 5,
+      "unique_works": 5,
+      "unique_work_ratio": 1.0,
+      "unique_authors": 1,
+      "unique_categories": 2
+    },
+    "S54_author_novelty_feedback_profile": {
+      "recommendation_turns": 3,
+      "book_placements": 14,
+      "unique_works": 14,
+      "unique_work_ratio": 1.0,
+      "unique_authors": 5,
+      "unique_categories": 6
+    },
+    "S55_new_search_resets_filters": {
+      "recommendation_turns": 4,
+      "book_placements": 16,
+      "unique_works": 16,
+      "unique_work_ratio": 1.0,
+      "unique_authors": 28,
+      "unique_categories": 26
+    },
+    "S56_empty_then_populated_history": {
+      "recommendation_turns": 2,
+      "book_placements": 8,
+      "unique_works": 8,
+      "unique_work_ratio": 1.0,
+      "unique_authors": 7,
+      "unique_categories": 10
+    },
+    "S57_similar_novelty_dislike_profile": {
+      "recommendation_turns": 3,
+      "book_placements": 11,
+      "unique_works": 11,
+      "unique_work_ratio": 1.0,
+      "unique_authors": 10,
+      "unique_categories": 11
+    },
+    "S58_book_author_context_and_novelty": {
+      "recommendation_turns": 2,
+      "book_placements": 8,
+      "unique_works": 8,
+      "unique_work_ratio": 1.0,
+      "unique_authors": 11,
+      "unique_categories": 12
+    },
+    "S59_cold_start_extended_journey": {
+      "recommendation_turns": 2,
+      "book_placements": 9,
+      "unique_works": 9,
+      "unique_work_ratio": 1.0,
+      "unique_authors": 8,
+      "unique_categories": 8
+    },
+    "S60_greeting_recommend_unknown_history": {
+      "recommendation_turns": 1,
+      "book_placements": 3,
+      "unique_works": 3,
+      "unique_work_ratio": 1.0,
+      "unique_authors": 15,
+      "unique_categories": 11
+    },
+    "S61_partial_cold_start_books": {
+      "recommendation_turns": 1,
+      "book_placements": 5,
+      "unique_works": 5,
+      "unique_work_ratio": 1.0,
+      "unique_authors": 5,
+      "unique_categories": 11
+    },
+    "S62_count_and_nlg_boundaries": {
+      "recommendation_turns": 4,
+      "book_placements": 32,
+      "unique_works": 32,
+      "unique_work_ratio": 1.0,
+      "unique_authors": 28,
+      "unique_categories": 19
+    },
+    "S63_greeting_with_main_speech_act": {
+      "recommendation_turns": 2,
+      "book_placements": 8,
+      "unique_works": 8,
+      "unique_work_ratio": 1.0,
+      "unique_authors": 8,
+      "unique_categories": 15
+    },
+    "S64_progressive_filter_refinement": {
+      "recommendation_turns": 4,
+      "book_placements": 20,
+      "unique_works": 20,
+      "unique_work_ratio": 1.0,
+      "unique_authors": 17,
+      "unique_categories": 33
+    },
+    "S65_cross_slot_collision_regressions": {
+      "recommendation_turns": 2,
+      "book_placements": 10,
+      "unique_works": 10,
+      "unique_work_ratio": 1.0,
+      "unique_authors": 9,
+      "unique_categories": 15
+    },
+    "S67_cold_start_with_mixed_titles": {
+      "recommendation_turns": 2,
+      "book_placements": 8,
+      "unique_works": 8,
+      "unique_work_ratio": 1.0,
+      "unique_authors": 8,
+      "unique_categories": 8
+    },
+    "S68_acknowledgement_has_no_feedback_side_effect": {
+      "recommendation_turns": 1,
+      "book_placements": 3,
+      "unique_works": 3,
+      "unique_work_ratio": 1.0,
+      "unique_authors": 15,
+      "unique_categories": 11
+    },
+    "S69_supported_recommendation_explanation": {
+      "recommendation_turns": 1,
+      "book_placements": 3,
+      "unique_works": 3,
+      "unique_work_ratio": 1.0,
+      "unique_authors": 11,
+      "unique_categories": 10
+    },
+    "S70_undercovered_structured_slots": {
+      "recommendation_turns": 2,
+      "book_placements": 6,
+      "unique_works": 6,
+      "unique_work_ratio": 1.0,
+      "unique_authors": 5,
+      "unique_categories": 8
+    },
+    "S71_semantic_query_variety": {
+      "recommendation_turns": 3,
+      "book_placements": 13,
+      "unique_works": 13,
+      "unique_work_ratio": 1.0,
+      "unique_authors": 25,
+      "unique_categories": 29
+    }
+  }
+}

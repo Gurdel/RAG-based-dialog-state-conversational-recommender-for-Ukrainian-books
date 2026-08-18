@@ -1,0 +1,241 @@
+{
+  "total_turns": 170,
+  "nlu_turns": 170,
+  "dm_turns": 170,
+  "nlu_exact_accuracy": 0.9058823529411765,
+  "dm_subset_accuracy": 0.9294117647058824,
+  "recommendation_assertion_turns": 39,
+  "recommendation_assertion_accuracy": 0.9743589743589743,
+  "nlu_constraint_metrics": {
+    "tp": 221,
+    "tn": 3511,
+    "fp": 12,
+    "fn": 6,
+    "precision": 0.9484978540772532,
+    "recall": 0.973568281938326,
+    "f1": 0.9608695652173913,
+    "accuracy": 0.9952
+  },
+  "nlu_constraint_metrics_by_field": {
+    "structured_constraints.authors": {
+      "tp": 34,
+      "tn": 138,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "accuracy": 1.0
+    },
+    "structured_constraints.categories": {
+      "tp": 27,
+      "tn": 137,
+      "fp": 8,
+      "fn": 1,
+      "precision": 0.7714285714285715,
+      "recall": 0.9642857142857143,
+      "f1": 0.8571428571428572,
+      "accuracy": 0.9479768786127167
+    },
+    "structured_constraints.series": {
+      "tp": 2,
+      "tn": 168,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "accuracy": 1.0
+    },
+    "structured_constraints.publishers": {
+      "tp": 2,
+      "tn": 168,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "accuracy": 1.0
+    },
+    "structured_constraints.languages": {
+      "tp": 6,
+      "tn": 164,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "accuracy": 1.0
+    },
+    "structured_constraints.periods": {
+      "tp": 7,
+      "tn": 161,
+      "fp": 2,
+      "fn": 0,
+      "precision": 0.7777777777777778,
+      "recall": 1.0,
+      "f1": 0.8750000000000001,
+      "accuracy": 0.9882352941176471
+    },
+    "structured_constraints.types": {
+      "tp": 4,
+      "tn": 166,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "accuracy": 1.0
+    },
+    "structured_constraints.year_from": {
+      "tp": 5,
+      "tn": 165,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "accuracy": 1.0
+    },
+    "structured_constraints.year_to": {
+      "tp": 2,
+      "tn": 168,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "accuracy": 1.0
+    },
+    "structured_constraints.pages_min": {
+      "tp": 2,
+      "tn": 168,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "accuracy": 1.0
+    },
+    "structured_constraints.pages_max": {
+      "tp": 3,
+      "tn": 167,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "accuracy": 1.0
+    },
+    "semantic_query.text": {
+      "tp": 14,
+      "tn": 152,
+      "fp": 0,
+      "fn": 4,
+      "precision": 1.0,
+      "recall": 0.7777777777777778,
+      "f1": 0.8750000000000001,
+      "accuracy": 0.9764705882352941
+    },
+    "books": {
+      "tp": 42,
+      "tn": 132,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "accuracy": 1.0
+    },
+    "requested_count": {
+      "tp": 59,
+      "tn": 111,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "accuracy": 1.0
+    },
+    "unresolved_entities.authors": {
+      "tp": 6,
+      "tn": 164,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "accuracy": 1.0
+    },
+    "unresolved_entities.books": {
+      "tp": 6,
+      "tn": 164,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.8571428571428571,
+      "f1": 0.923076923076923,
+      "accuracy": 0.9941520467836257
+    },
+    "unresolved_entities.categories": {
+      "tp": 0,
+      "tn": 169,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null,
+      "accuracy": 0.9941176470588236
+    },
+    "unresolved_entities.series": {
+      "tp": 0,
+      "tn": 170,
+      "fp": 0,
+      "fn": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "accuracy": 1.0
+    },
+    "unresolved_entities.publishers": {
+      "tp": 0,
+      "tn": 170,
+      "fp": 0,
+      "fn": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "accuracy": 1.0
+    },
+    "unresolved_entities.languages": {
+      "tp": 0,
+      "tn": 169,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null,
+      "accuracy": 0.9941176470588236
+    },
+    "unresolved_entities.periods": {
+      "tp": 0,
+      "tn": 170,
+      "fp": 0,
+      "fn": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "accuracy": 1.0
+    },
+    "unresolved_entities.types": {
+      "tp": 0,
+      "tn": 170,
+      "fp": 0,
+      "fn": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "accuracy": 1.0
+    }
+  }
+}

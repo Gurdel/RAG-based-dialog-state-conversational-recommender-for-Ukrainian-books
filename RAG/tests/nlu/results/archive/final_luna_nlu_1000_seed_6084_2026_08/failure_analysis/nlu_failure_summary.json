@@ -1,0 +1,42 @@
+{
+  "processed": "RAG/tests/nlu/results/luna_v2_replay_cross_fuzzy_v24_1000_seed_6084/nlu_processed_log.jsonl",
+  "cache": "RAG/tests/nlu/cache/luna_v2_responses.jsonl",
+  "relaxed_failed_rows": 120,
+  "primary_cause_counts": {
+    "validator_or_postprocessing": 42,
+    "nlu_llm": 31,
+    "gold_review": 25,
+    "mention_extractor": 22
+  },
+  "all_cause_row_counts": {
+    "nlu_llm": 45,
+    "validator_or_postprocessing": 44,
+    "mention_extractor": 40,
+    "gold_review": 25,
+    "cross_field_semantic_review": 2,
+    "candidate_retrieval_or_fuzzy": 1
+  },
+  "failure_path_counts": {
+    "structured_constraints.categories": 35,
+    "books": 28,
+    "unresolved_entities.books": 27,
+    "structured_constraints.series": 21,
+    "intent": 17,
+    "unresolved_entities.authors": 15,
+    "structured_constraints.periods": 9,
+    "unresolved_entities.categories": 8,
+    "structured_constraints.publishers": 7,
+    "structured_constraints.authors": 5,
+    "unresolved_entities.publishers": 4,
+    "unresolved_entities.series": 3,
+    "structured_constraints.languages": 2,
+    "semantic_query.text": 2
+  },
+  "gold_review_subtype_rows": {
+    "unsupported_expected": 0,
+    "grounded_actual": 25
+  },
+  "missing_mention_cache_rows": 0,
+  "missing_nlu_cache_rows": 0,
+  "classification_note": "Heuristic diagnostic labels; gold/cross-field cases require manual confirmation before edits."
+}

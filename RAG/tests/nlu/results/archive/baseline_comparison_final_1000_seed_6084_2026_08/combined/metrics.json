@@ -1,0 +1,96 @@
+{
+  "evaluated": 1000,
+  "strict_exact_accuracy": 0.116,
+  "relaxed_new_exact_accuracy": 0.132,
+  "intent_accuracy": 0.521,
+  "strict_constraint_metrics": {
+    "tp": 615,
+    "tn": 20267,
+    "fp": 262,
+    "fn": 1554,
+    "precision": 0.701254275940707,
+    "recall": 0.2835408022130014,
+    "f1": 0.4038082731451083,
+    "accuracy": 0.9199929509207859
+  },
+  "relaxed_new_constraint_metrics": {
+    "tp": 640,
+    "tn": 20304,
+    "fp": 200,
+    "fn": 1529,
+    "precision": 0.7619047619047619,
+    "recall": 0.2950668510834486,
+    "f1": 0.42539049518112326,
+    "accuracy": 0.9237418956468045
+  },
+  "field_exact_accuracy": {
+    "structured_constraints.authors": 0.824,
+    "structured_constraints.categories": 0.831,
+    "structured_constraints.series": 0.877,
+    "structured_constraints.publishers": 0.933,
+    "structured_constraints.languages": 0.94,
+    "structured_constraints.periods": 0.935,
+    "structured_constraints.types": 0.935,
+    "structured_constraints.year_from": 0.977,
+    "structured_constraints.year_to": 0.974,
+    "structured_constraints.pages_min": 0.918,
+    "structured_constraints.pages_max": 0.962,
+    "semantic_query.text": 0.887,
+    "books": 0.682,
+    "requested_count": 0.992,
+    "unresolved_entities.authors": 0.983,
+    "unresolved_entities.books": 0.985,
+    "unresolved_entities.categories": 0.999,
+    "unresolved_entities.series": 0.997,
+    "unresolved_entities.publishers": 0.997,
+    "unresolved_entities.languages": 0.999,
+    "unresolved_entities.periods": 1.0,
+    "unresolved_entities.types": 0.998
+  },
+  "by_intent": {
+    "acknowledgement": {
+      "count": 10,
+      "relaxed_new_exact_accuracy": 0.0
+    },
+    "author_query": {
+      "count": 92,
+      "relaxed_new_exact_accuracy": 0.0
+    },
+    "book_query": {
+      "count": 116,
+      "relaxed_new_exact_accuracy": 0.0
+    },
+    "explain_recommendation": {
+      "count": 6,
+      "relaxed_new_exact_accuracy": 0.0
+    },
+    "feedback_dislike": {
+      "count": 66,
+      "relaxed_new_exact_accuracy": 0.0
+    },
+    "feedback_like": {
+      "count": 67,
+      "relaxed_new_exact_accuracy": 0.014925373134328358
+    },
+    "greeting": {
+      "count": 19,
+      "relaxed_new_exact_accuracy": 0.21052631578947367
+    },
+    "recommend_book": {
+      "count": 481,
+      "relaxed_new_exact_accuracy": 0.1787941787941788
+    },
+    "recommendation_history": {
+      "count": 6,
+      "relaxed_new_exact_accuracy": 0.0
+    },
+    "similar_book": {
+      "count": 117,
+      "relaxed_new_exact_accuracy": 0.18803418803418803
+    },
+    "unknown": {
+      "count": 20,
+      "relaxed_new_exact_accuracy": 0.95
+    }
+  }
+}

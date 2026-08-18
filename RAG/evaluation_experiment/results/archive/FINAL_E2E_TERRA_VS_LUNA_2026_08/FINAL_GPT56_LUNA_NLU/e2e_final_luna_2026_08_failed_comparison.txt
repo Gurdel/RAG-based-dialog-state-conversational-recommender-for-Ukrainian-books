@@ -1,0 +1,1714 @@
+FAILED E2E SCENARIOS
+Total turns: 170
+Failed turns: 21
+Passed turns: 149
+
+========================================================================================
+SCENARIO Semantic recommendation by theme
+ID: S08_semantic_theme
+
+> TURN 1
+User: Хочу книжку про війну, пам'ять і втрату
+
+NLU comparison: FAILED
+NLU failure paths:
+- semantic_query.text: expected "книжка про війну, пам'ять і втрату", actual "війна, пам'ять і втрата"
+
+Expected NLU summary:
+{
+  "intent": "recommend_book",
+  "semantic_query": {
+    "text": "книжка про війну, пам'ять і втрату"
+  }
+}
+
+Actual NLU summary:
+{
+  "intent": "recommend_book",
+  "semantic_query": {
+    "text": "війна, пам'ять і втрата"
+  }
+}
+
+NLU constraint metrics for this turn:
+{
+  "tp": 0,
+  "tn": 21,
+  "fp": 1,
+  "fn": 1,
+  "precision": 0.0,
+  "recall": 0.0,
+  "f1": null,
+  "accuracy": 0.9130434782608695
+}
+
+NLU constraint fields with FP/FN:
+{
+  "semantic_query.text": {
+    "tp": 0,
+    "tn": 0,
+    "fp": 1,
+    "fn": 1,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": null,
+    "accuracy": 0.0
+  }
+}
+
+NLG output excerpt:
+Знайдено 23 книг. Покажи 5 із них.
+
+1. Хіба ревуть воли, як ясла повні? — Панас Мирний  
+Чому може зацікавити: класична українська проза (XIX–поч. XX ст.) — корисна, якщо ви хочете історичну перспективу та мовну/культурну спадщину, яка допомагає осмислювати минуле й його вплив на сьогодення (мовою: українська; вид.: Кондор; 292 с.).  
+(Опис відсутній у базі.)
+
+2. У присутності ангела — Володимир Нікітін "Африканич"  
+Чому може зацікавити: поєднання сучасної прози, поезії та духовної лірики може запропонувати ліричні, рефлексивні тексти про внутрішні переживання, пам’ять і втрату (мова: українська; вид.: Колесо Життя; 132 с.).  
+(Опис відсутній у базі.)
+
+3. Скарбниця пам’яті — Олександр Неалов  
+Чому може зацікавити: як біографічна сучасна проза в серії "Життя як воно є", назва й жанр вказують на тематичний фокус на пам’яті та особистих спогадах (мова: українська; вид.: Арт Економі; 328 с.).  
+(Опис відсутній у базі.)
+
+4. Обірвана струна — Ніна Фіалко  
+Чому може зацікавити: належить до воєнної прози — безпосередньо релевантна темам війни, втрати й їхніх наслідків у сучасній прозі (мова: українська; вид.: Навчальна книга - Богдан; 352 с.).  
+(Опис відсутній у базі.)
+
+5. Три потоки м
+...[truncated]
+
+========================================================================================
+SCENARIO Semantic recommendation by mood
+ID: S09_semantic_mood
+
+> TURN 1
+User: Порадь щось меланхолійне, але не надто важке
+
+NLU comparison: FAILED
+NLU failure paths:
+- semantic_query.text: expected 'меланхолійне, але не надто важке', actual 'меланхолійна, але не надто важка книга'
+
+Expected NLU summary:
+{
+  "intent": "recommend_book",
+  "semantic_query": {
+    "text": "меланхолійне, але не надто важке"
+  }
+}
+
+Actual NLU summary:
+{
+  "intent": "recommend_book",
+  "semantic_query": {
+    "text": "меланхолійна, але не надто важка книга"
+  }
+}
+
+NLU constraint metrics for this turn:
+{
+  "tp": 0,
+  "tn": 21,
+  "fp": 1,
+  "fn": 1,
+  "precision": 0.0,
+  "recall": 0.0,
+  "f1": null,
+  "accuracy": 0.9130434782608695
+}
+
+NLU constraint fields with FP/FN:
+{
+  "semantic_query.text": {
+    "tp": 0,
+    "tn": 0,
+    "fp": 1,
+    "fn": 1,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": null,
+    "accuracy": 0.0
+  }
+}
+
+NLG output excerpt:
+Знайдено 25 книг. Покажи 5 із них.
+
+1. Корона. Збірка поезій — Софія Весна  
+Опис відсутній у базі. Навіває інтерес тим, що це поетична збірка із категоріями "Духовна" та "Поезія – то подорож у світ емоцій"; невеликий обсяг (112 с.) робить її зручною для ліричного, не надто важкого читання.
+
+2. Михайло семиліток. Княжа слава — Антін Лотоцький  
+Опис відсутній у базі. Як класична проза середнього обсягу (200 с.) ця книга підходить для розміреного, помірно рефлексивного читання у традиційному стилі.
+
+3. Джмеленя та володарка злиднів — Галина Микитчак, Тарас Микитчак  
+Опис відсутній у базі. Жанри — пригоди, фентезі, сучасне фентезі — означають, що читання може бути легшим та образним; сучасна проза й фентезійні елементи часто поєднують пригоду з м’якою, ліричною тональністю.
+
+4. Апокаліпсична картина в Києві — Іван Нечуй  
+Опис відсутній у базі. Класична проза автора з епохи кінця XIX — поч. XX ст.; як е‑книга може бути зручним варіантом для тих, хто шукає класичну, можливо меланхолічну, але доступну за формою прозу.
+
+5. Крокви над табором. Оповідання. Есеї — Іван Багряний  
+Опис відсутній у базі. Назва вказує на збірку оповідань і есеїв класичної прози; короткі форми (есеї, оповідан
+...[truncated]
+
+========================================================================================
+SCENARIO Feedback clarification for missing book
+ID: S18_feedback_missing_book_then_answer
+
+> TURN 2
+User: Тигролови
+
+NLU comparison: FAILED
+NLU failure paths:
+- intent: expected 'feedback_dislike', actual 'clarification_answer'
+
+Expected NLU summary:
+{
+  "intent": "feedback_dislike",
+  "books": [
+    "Тигролови"
+  ]
+}
+
+Actual NLU summary:
+{
+  "intent": "clarification_answer",
+  "books": [
+    "Тигролови"
+  ]
+}
+
+NLU constraint metrics for this turn:
+{
+  "tp": 1,
+  "tn": 21,
+  "fp": 0,
+  "fn": 0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "accuracy": 1.0
+}
+
+NLG output excerpt:
+Ось інформація про книгу "Тигролови":
+
+- Назва: Тигролови  
+- Автор: Іван Багряний  
+- Категорії: Література; Пригодницька проза; Класична проза  
+- Опис: Серія "Класика української літератури" включає перелік творів видатних українських письменників за програмою Міністерства освіти та науки України для позакласного читання учнів середніх загальноосвітніх навчальних закладів.  
+- Тип: Паперова  
+- Мова: Українська  
+- Видавництво: Центр навчальної літератури  
+- Серія: Класика української літератури  
+- Період: Література XX ст.  
+- Рік видання: 2020  
+- Сторінок: 224  
+- Формат: 60х84/16 (~145х205 мм)  
+- Тип палітурки: М'яка
+
+Хочете, щоб я знайшов наявність чи ціну цього видання?
+
+========================================================================================
+SCENARIO Broad request should trigger clarification
+ID: S21_broad_clarification
+
+> TURN 1
+User: Порадь українську літературу
+
+NLU comparison: FAILED
+NLU failure paths:
+- structured_constraints.categories: expected ['Українська література'], actual ['Література']
+- structured_constraints.languages: expected [], actual ['Українська']
+
+Expected NLU summary:
+{
+  "intent": "recommend_book",
+  "structured_constraints": {
+    "categories": [
+      "Українська література"
+    ]
+  }
+}
+
+Actual NLU summary:
+{
+  "intent": "recommend_book",
+  "structured_constraints": {
+    "categories": [
+      "Література"
+    ],
+    "languages": [
+      "Українська"
+    ]
+  }
+}
+
+NLU constraint metrics for this turn:
+{
+  "tp": 0,
+  "tn": 20,
+  "fp": 2,
+  "fn": 1,
+  "precision": 0.0,
+  "recall": 0.0,
+  "f1": null,
+  "accuracy": 0.8695652173913043
+}
+
+NLU constraint fields with FP/FN:
+{
+  "structured_constraints.categories": {
+    "tp": 0,
+    "tn": 0,
+    "fp": 1,
+    "fn": 1,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": null,
+    "accuracy": 0.0
+  },
+  "structured_constraints.languages": {
+    "tp": 0,
+    "tn": 0,
+    "fp": 1,
+    "fn": 0,
+    "precision": 0.0,
+    "recall": null,
+    "f1": null,
+    "accuracy": 0.0
+  }
+}
+
+NLG output excerpt:
+Знайдено 141 книг. Покажи 5 із них.
+
+1. Сосонка — Олена Пчілка (Аудіо, українська, Мультимедійне видавництво Стрельбицького, Література XIX - поч. XX ст., 2019)  
+   Чому може зацікавити: коротке оповідання з класики, яке торкається тем соціальної нерівності та доброти через дитячі образи; підходить тим, хто любить історії з моральним підтекстом у форматі аудіо.
+
+2. Тигролови — Іван Багряний (Паперова, українська, Центр навчальної літератури, серія "Класика української літератури", Література XX ст., 2020, 224 с.)  
+   Чому може зацікавити: пригодницька класика XX століття, видана в серії для позакласного читання — хороший вибір для тих, хто шукає відомі твори української літератури у паперовому виданні.
+
+3. Класична українська література. Книги для дітей. 7 клас — Іван Франко, Михайло Стельмах, Пантелеймон Куліш, Андрій Чайковський, Олекса Стороженко, Леонід Кисельов, Анатолій Дімаров (Електронна, українська, Мультимедійне видавництво Стрельбицького, Література XX ст., 2020)  
+   Чому може зацікавити: електронна збірка творів відомих авторів, призначена для 7 класу — підходить для шкільного використання або для знайомства з канонічними авторами; опис у базі відсутній, але метадані
+...[truncated]
+
+========================================================================================
+SCENARIO Requested count for three modern novels
+ID: S27_requested_count_three
+
+> TURN 1
+User: Порадь рівно 3 сучасні романи
+
+NLU comparison: FAILED
+NLU failure paths:
+- structured_constraints.categories: expected ['Сучасна проза'], actual []
+- structured_constraints.periods: expected [], actual ['Сучасна література']
+- unresolved_entities.categories: expected [], actual ['романи']
+
+Expected NLU summary:
+{
+  "intent": "recommend_book",
+  "requested_count": 3,
+  "structured_constraints": {
+    "categories": [
+      "Сучасна проза"
+    ]
+  }
+}
+
+Actual NLU summary:
+{
+  "intent": "recommend_book",
+  "requested_count": 3,
+  "structured_constraints": {
+    "periods": [
+      "Сучасна література"
+    ]
+  },
+  "unresolved_entities": {
+    "categories": [
+      "романи"
+    ]
+  }
+}
+
+NLU constraint metrics for this turn:
+{
+  "tp": 1,
+  "tn": 18,
+  "fp": 2,
+  "fn": 1,
+  "precision": 0.3333333333333333,
+  "recall": 0.5,
+  "f1": 0.4,
+  "accuracy": 0.8636363636363636
+}
+
+NLU constraint fields with FP/FN:
+{
+  "structured_constraints.categories": {
+    "tp": 0,
+    "tn": 0,
+    "fp": 0,
+    "fn": 1,
+    "precision": null,
+    "recall": 0.0,
+    "f1": null,
+    "accuracy": 0.0
+  },
+  "structured_constraints.periods": {
+    "tp": 0,
+    "tn": 0,
+    "fp": 1,
+    "fn": 0,
+    "precision": 0.0,
+    "recall": null,
+    "f1": null,
+    "accuracy": 0.0
+  },
+  "unresolved_entities.categories": {
+    "tp": 0,
+    "tn": 0,
+    "fp": 1,
+    "fn": 0,
+    "precision": 0.0,
+    "recall": null,
+    "f1": null,
+    "accuracy": 0.0
+  }
+}
+
+DM comparison: FAILED
+DM failure paths:
+- action: expected 'recommend', actual 'clarification'
+- requested_count: expected 3, actual None
+
+NLG output excerpt:
+Не знайшов категорію «романи» в базі. Можливо, ви мали на увазі: «Coming of age: романи про дорослішання», «Історичні романи», «Бізнес-романи», «Екранізовані романи в електронному форматі», «Кіноромани і екранізації»?
+
+========================================================================================
+SCENARIO Negative preference not implemented
+ID: S28_unsupported_negative_constraint
+
+> TURN 1
+User: Порадь щось сучасне, але не поезію
+
+NLU comparison: FAILED
+NLU failure paths:
+- structured_constraints.categories: expected [], actual ['Сучасна проза']
+- semantic_query.text: expected 'не поезію', actual None
+
+Expected NLU summary:
+{
+  "intent": "recommend_book",
+  "structured_constraints": {
+    "periods": [
+      "Сучасна література"
+    ]
+  },
+  "semantic_query": {
+    "text": "не поезію"
+  }
+}
+
+Actual NLU summary:
+{
+  "intent": "recommend_book",
+  "structured_constraints": {
+    "categories": [
+      "Сучасна проза"
+    ],
+    "periods": [
+      "Сучасна література"
+    ]
+  }
+}
+
+NLU constraint metrics for this turn:
+{
+  "tp": 1,
+  "tn": 19,
+  "fp": 1,
+  "fn": 1,
+  "precision": 0.5,
+  "recall": 0.5,
+  "f1": 0.5,
+  "accuracy": 0.9090909090909091
+}
+
+NLU constraint fields with FP/FN:
+{
+  "structured_constraints.categories": {
+    "tp": 0,
+    "tn": 0,
+    "fp": 1,
+    "fn": 0,
+    "precision": 0.0,
+    "recall": null,
+    "f1": null,
+    "accuracy": 0.0
+  },
+  "semantic_query.text": {
+    "tp": 0,
+    "tn": 0,
+    "fp": 0,
+    "fn": 1,
+    "precision": null,
+    "recall": 0.0,
+    "f1": null,
+    "accuracy": 0.0
+  }
+}
+
+NLG output excerpt:
+Знайдено 1450 книг. Покажи 5 із них.
+
+1. Диво для Данилка — Євген Хміль  
+Чому може зацікавити: сучасна проза про мотиви доброчинності, складні моральні вибори, роботу над мріями й кохання — цікаво тим, хто любить психологічні й етичні дилеми в реалістичному ключі. Електронна версія, 2022, 288 сторінок.
+
+2. Ворота у небо. Фантастичний феєрверк — Наталка Ліщинська  
+Чому може зацікавити: збірка різнопланових фантастичних оповідань (від гумору до містики), підходить читачам, які хочуть сучасної прози з елементами пригод і фантастики та різноманіттям форм. Паперова книга, тверда палітурка, 2024, 176 сторінок.
+
+3. Потяг — Людмила Колб  
+Чому може зацікавити: підліткова/сучасна жіноча проза про дорослішання, формування тілесності й перше кохання — для тих, хто шукає емоційні, внутрішні переживання й реалістичний підхід до підліткових тем. Електронна, 2024, 384 сторінки.
+
+4. Таких тисячі — Ольга Саліпа  
+Чому може зацікавити: сучасна проза про життя різних жінок у часи війни 2022 року — підходить, якщо цікавлять соціально-реалістичні жіночі історії про втрати, пошук світла й відновлення. Електронна, 2025, 368 сторінок.
+
+5. Ріка життя — Ніна Фіалко  
+Чому може зацікавити: роман про двох п
+...[truncated]
+
+========================================================================================
+SCENARIO Price and availability are not implemented
+ID: S29_unsupported_price_availability
+
+> TURN 1
+User: Порадь книгу до 200 гривень, яка є в наявності
+
+NLU comparison: FAILED
+NLU failure paths:
+- semantic_query.text: expected 'до 200 гривень, є в наявності', actual 'книга до 200 гривень, яка є в наявності'
+
+Expected NLU summary:
+{
+  "intent": "recommend_book",
+  "semantic_query": {
+    "text": "до 200 гривень, є в наявності"
+  }
+}
+
+Actual NLU summary:
+{
+  "intent": "recommend_book",
+  "semantic_query": {
+    "text": "книга до 200 гривень, яка є в наявності"
+  }
+}
+
+NLU constraint metrics for this turn:
+{
+  "tp": 0,
+  "tn": 21,
+  "fp": 1,
+  "fn": 1,
+  "precision": 0.0,
+  "recall": 0.0,
+  "f1": null,
+  "accuracy": 0.9130434782608695
+}
+
+NLU constraint fields with FP/FN:
+{
+  "semantic_query.text": {
+    "tp": 0,
+    "tn": 0,
+    "fp": 1,
+    "fn": 1,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": null,
+    "accuracy": 0.0
+  }
+}
+
+NLG output excerpt:
+Знайдено 24 книг. Покажи 5 із них.
+Причина рекомендації:
+Книги підібрані за змістом вашого запиту.
+
+1) Євген Гребінка. Вибране
+- Опис відсутній у базі. Може зацікавити шанувальників ліричної, любовної поезії та класики української літератури XIX — поч. XX ст.; електронний формат зручний для читання на пристроях; видавництво Yakaboo.ua, 2017 р.
+
+2) Григорій Косинка. Твори
+- Опис відсутній у базі. Підійде тим, хто цінує класику прози; паперова книга, компактний формат (145х200 мм) і 158 сторінок роблять її зручною для читання; видання Центру навчальної літератури (2020).
+
+3) Отак загинув Гуска. Прощай село
+- Опис відсутній у базі. Цікаво для тих, хто шукає п’єси або класичну прозу XX ст.; паперова книга у «Кольоровій серії» (Кондор, 2021), помірний обсяг — 148 сторінок.
+
+4) Камінь навернення
+- Опис відсутній у базі. Підійде читачам, зацікавленим у релігійно-духовній тематиці, афоризмах і коротких оповіданнях — поєднує кілька жанрів (афоризми, духовність, оповідання, сучасна проза); паперова тверда палітурка, 240 сторінок (Апріорі, 2015).
+
+5) Дивні діла твої, Господи!
+- Опис відсутній у базі. Підходить для любителів класичної прози, якщо хочете більш об’ємну читанку (302 сторінки); па
+...[truncated]
+
+========================================================================================
+SCENARIO Manual repaired flow: Tigrolovy to Chorna rada
+ID: S31_manual_tigrolovy_chorna_rada_repaired_flow
+
+> TURN 3
+User: чорна рада звучить круто. про що вона?
+
+NLU comparison: FAILED
+NLU failure paths:
+- semantic_query.text: expected None, actual 'про що книга'
+
+Expected NLU summary:
+{
+  "intent": "book_query",
+  "books": [
+    "Чорна рада"
+  ]
+}
+
+Actual NLU summary:
+{
+  "intent": "book_query",
+  "books": [
+    "Чорна рада"
+  ],
+  "semantic_query": {
+    "text": "про що книга"
+  }
+}
+
+NLU constraint metrics for this turn:
+{
+  "tp": 1,
+  "tn": 20,
+  "fp": 1,
+  "fn": 0,
+  "precision": 0.5,
+  "recall": 1.0,
+  "f1": 0.6666666666666666,
+  "accuracy": 0.9545454545454546
+}
+
+NLU constraint fields with FP/FN:
+{
+  "semantic_query.text": {
+    "tp": 0,
+    "tn": 0,
+    "fp": 1,
+    "fn": 0,
+    "precision": 0.0,
+    "recall": null,
+    "f1": null,
+    "accuracy": 0.0
+  }
+}
+
+NLG output excerpt:
+«Чорна рада» — історичний роман Пантелеймона Куліша. У ньому відтворено події 1663 року: після смерті Богдана Хмельницького починається запекла боротьба за гетьманську булаву. Роман вважають першим українським історичним романом.
+
+Коротко про автора (з контексту): Пантелеймон Куліш (1819—1897) — визначний український письменник, просвітитель і гуманіст, автор прозових, поетичних і драматичних творів та перекладів.
+
+Додаткові дані про видання (з контексту):
+- Категорії: Класична проза; Харкове; ми з тобою  
+- Тип: Електронна  
+- Мова: Українська  
+- Видавництво: Фоліо  
+- Серія: Шкільна бібліотека української та світової літератури  
+- Період: Література XIX - поч. XX ст. (до 1918 р)  
+- Рік видання: 2017
+
+Хочете короткий виклад сюжету або приклади персонажів?
+
+> TURN 6
+User: про куліша
+
+NLU comparison: FAILED
+NLU failure paths:
+- structured_constraints.authors: expected ['Пантелеймон Куліш'], actual []
+- unresolved_entities.authors: expected [], actual ['Куліш']
+
+Expected NLU summary:
+{
+  "intent": "author_query",
+  "structured_constraints": {
+    "authors": [
+      "Пантелеймон Куліш"
+    ]
+  }
+}
+
+Actual NLU summary:
+{
+  "intent": "author_query",
+  "unresolved_entities": {
+    "authors": [
+      "Куліш"
+    ]
+  }
+}
+
+NLU constraint metrics for this turn:
+{
+  "tp": 0,
+  "tn": 20,
+  "fp": 1,
+  "fn": 1,
+  "precision": 0.0,
+  "recall": 0.0,
+  "f1": null,
+  "accuracy": 0.9090909090909091
+}
+
+NLU constraint fields with FP/FN:
+{
+  "structured_constraints.authors": {
+    "tp": 0,
+    "tn": 0,
+    "fp": 0,
+    "fn": 1,
+    "precision": null,
+    "recall": 0.0,
+    "f1": null,
+    "accuracy": 0.0
+  },
+  "unresolved_entities.authors": {
+    "tp": 0,
+    "tn": 0,
+    "fp": 1,
+    "fn": 0,
+    "precision": 0.0,
+    "recall": null,
+    "f1": null,
+    "accuracy": 0.0
+  }
+}
+
+NLG output excerpt:
+Ось коротка довідка про автора:
+
+Пантелеймон Куліш
+- Повне ім'я: Пантелеймон Куліш
+- Дата народження: 7 серпня 1819 р.
+- Кількість творів у базі: 105
+
+Біографія (з бази):
+Важко недооцінити внесок Пантелеймона Куліша у розвиток української культури та мови. Автор найрізноманітніших за жанром публікацій, серед яких історичні книги, оповідання та повісті, поезія, навчальна література, статті і замітки. І хоча часом більше уваги приділяють його сучасникові - Тарасу Шевченку, Куліш також був двигуном, який підтримував рух українофілів. За свою діяльність він неодноразово засуджувався, навіть був на засланні, проте не дивлячись ні на що не припиняв тієї діяльності, якій присвятив усе своє життя. Пантелеймон Куліш народився в родині заможного селянина, що мав дворянське звання. Таке походження дозволяло йому закін...
+
+Приклади книг із бази:
+1) Класична українська література. Книги для дітей. 7 клас  
+   - Тип: Електронна; Мова: Українська; Видавництво: Мультимедійне видавництво Стрельбицького; Рік: 2020  
+   - Опис: відсутній у базі.
+
+2) Чорна Рада  
+   - Тип: Електронна; Мова: Українська; Видавництво: Мультимедійне видавництво Стрельбицького; Період: Література XIX - поч. XX ст.; Рік: 20
+...[truncated]
+
+> TURN 7
+User: про пантелеймона. так, давай детальніше про його доробок
+
+NLU comparison: FAILED
+NLU failure paths:
+- semantic_query.text: expected None, actual 'детальніше про творчий доробок Пантелеймона Куліша'
+
+Expected NLU summary:
+{
+  "intent": "author_query",
+  "structured_constraints": {
+    "authors": [
+      "Пантелеймон Куліш"
+    ]
+  }
+}
+
+Actual NLU summary:
+{
+  "intent": "author_query",
+  "structured_constraints": {
+    "authors": [
+      "Пантелеймон Куліш"
+    ]
+  },
+  "semantic_query": {
+    "text": "детальніше про творчий доробок Пантелеймона Куліша"
+  }
+}
+
+NLU constraint metrics for this turn:
+{
+  "tp": 1,
+  "tn": 20,
+  "fp": 1,
+  "fn": 0,
+  "precision": 0.5,
+  "recall": 1.0,
+  "f1": 0.6666666666666666,
+  "accuracy": 0.9545454545454546
+}
+
+NLU constraint fields with FP/FN:
+{
+  "semantic_query.text": {
+    "tp": 0,
+    "tn": 0,
+    "fp": 1,
+    "fn": 0,
+    "precision": 0.0,
+    "recall": null,
+    "f1": null,
+    "accuracy": 0.0
+  }
+}
+
+NLG output excerpt:
+Коротко про автора
+- Пантелеймон Куліш (7 серпня 1819) — видатний діяч української культури і мови. У біографії зазначено, що його важко недооцінити як рушія руху українофілів: він писав історичні книги, оповідання й повісті, поезію, навчальну літературу, статті й замітки; за свою діяльність неодноразово піддавався переслідуванням і навіть засланням. У базі зареєстровано 105 його творів.
+
+Приклади доробку (з наявної бази)
+1) Класична українська література. Книги для дітей. 7 клас
+- Тип: Електронна
+- Мова: Українська
+- Видавництво: Мультимедійне видавництво Стрельбицького
+- Період: Література XX ст.
+- Рік: 2020
+- Примітка: опис у базі відсутній.
+
+2) Чорна Рада (електронне видання)
+- Опис: Роман описує події історичного минулого — відхід Правобережної України від Польщі, суперечку за гетьманську булаву, темні події, насильство й обман; на тлі суспільних заворушень розгортається історія кохання Петра і Лесі. У творі є паралелі із сучасністю.
+- Тип: Електронна
+- Мова: Українська
+- Видавництво: Мультимедійне видавництво Стрельбицького
+- Період: Література XIX - поч. XX ст.
+- Рік: 2015
+
+3) Пантелеймон Куліш. Повне зібрання творів. Переклади і переспіви. Том 1. Шекспирові твори. Отелло. Т
+...[truncated]
+
+========================================================================================
+SCENARIO Author disambiguation and contextual narrowing
+ID: S33_author_disambiguation_repaired_context
+
+> TURN 1
+User: Розкажи про Куліша
+
+NLU comparison: FAILED
+NLU failure paths:
+- unresolved_entities.authors: expected ['Куліш'], actual ['Куліша']
+
+Expected NLU summary:
+{
+  "intent": "author_query",
+  "unresolved_entities": {
+    "authors": [
+      "Куліш"
+    ]
+  }
+}
+
+Actual NLU summary:
+{
+  "intent": "author_query",
+  "unresolved_entities": {
+    "authors": [
+      "Куліша"
+    ]
+  }
+}
+
+NLU constraint metrics for this turn:
+{
+  "tp": 0,
+  "tn": 21,
+  "fp": 1,
+  "fn": 1,
+  "precision": 0.0,
+  "recall": 0.0,
+  "f1": null,
+  "accuracy": 0.9130434782608695
+}
+
+NLU constraint fields with FP/FN:
+{
+  "unresolved_entities.authors": {
+    "tp": 0,
+    "tn": 0,
+    "fp": 1,
+    "fn": 1,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": null,
+    "accuracy": 0.0
+  }
+}
+
+NLG output excerpt:
+Не знайшов автора «Куліша» в базі. Можливо, ви мали на увазі: «Володимир Куліш», «Микола Куліш», «Пантелеймон Куліш», «Анастасія Нікуліна», «Поліна Кулакова»?
+
+========================================================================================
+SCENARIO Requested count for semantic theme
+ID: S35_count_semantic_war_memory
+
+> TURN 1
+User: Порадь 6 книг про війну і пам'ять
+
+NLU comparison: FAILED
+NLU failure paths:
+- semantic_query.text: expected "про війну і пам'ять", actual "війна і пам'ять"
+
+Expected NLU summary:
+{
+  "intent": "recommend_book",
+  "requested_count": 6,
+  "semantic_query": {
+    "text": "про війну і пам'ять"
+  }
+}
+
+Actual NLU summary:
+{
+  "intent": "recommend_book",
+  "requested_count": 6,
+  "semantic_query": {
+    "text": "війна і пам'ять"
+  }
+}
+
+NLU constraint metrics for this turn:
+{
+  "tp": 1,
+  "tn": 20,
+  "fp": 1,
+  "fn": 1,
+  "precision": 0.5,
+  "recall": 0.5,
+  "f1": 0.5,
+  "accuracy": 0.9130434782608695
+}
+
+NLU constraint fields with FP/FN:
+{
+  "semantic_query.text": {
+    "tp": 0,
+    "tn": 0,
+    "fp": 1,
+    "fn": 1,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": null,
+    "accuracy": 0.0
+  }
+}
+
+NLG output excerpt:
+Знайдено 29 книг. Покажи 6 із них.
+
+1. Хіба ревуть воли, як ясла повні? — Панас Мирний  
+   Чому може зацікавити: класична проза української літератури (період XIX — поч. XX ст.), корисна, якщо шукаєте історичну або традиційну перспективу в українській літературі; Опис відсутній у базі.
+
+2. Скарбниця пам’яті — Олександр Неалов  
+   Чому може зацікавити: належить до біографічної та сучасної прози, отже підходить, якщо вас цікавлять спогади, біографічні наративи і теми пам’яті; Опис відсутній у базі.
+
+3. Пор'ядна львівська пані — Люба Клименко  
+   Чому може зацікавити: сучасна електронна проза з елементами еротики (серія “Вибір читачів”), підходить для тих, хто шукає сучасні особистісні й інтимні наративи; Опис відсутній у базі.
+
+4. У присутності ангела — Володимир Нікітін "Африканич"  
+   Чому може зацікавити: поєднує ліричну любовну та духовну тематику з елементами сучасної прози й поезії — добрий вибір, якщо шукаєте лірично-духовні рефлексії; Опис відсутній у базі.
+
+5. Кайдашева сім’я — Іван Нечуй  
+   Чому може зацікавити: класична проза (література XIX — поч. XX ст.) про сімейні взаємини в українському контексті — корисно для розуміння традиційних соціальних образів у літератур
+...[truncated]
+
+========================================================================================
+SCENARIO Progressive constraints with count
+ID: S44_progressive_constraints_with_count
+
+> TURN 1
+User: Порадь 5 сучасних книг
+
+NLU comparison: FAILED
+NLU failure paths:
+- unresolved_entities.categories: expected [], actual ['проза']
+
+Expected NLU summary:
+{
+  "intent": "recommend_book",
+  "requested_count": 5,
+  "structured_constraints": {
+    "periods": [
+      "Сучасна література"
+    ]
+  }
+}
+
+Actual NLU summary:
+{
+  "intent": "recommend_book",
+  "requested_count": 5,
+  "structured_constraints": {
+    "periods": [
+      "Сучасна література"
+    ]
+  },
+  "unresolved_entities": {
+    "categories": [
+      "проза"
+    ]
+  }
+}
+
+NLU constraint metrics for this turn:
+{
+  "tp": 2,
+  "tn": 19,
+  "fp": 1,
+  "fn": 0,
+  "precision": 0.6666666666666666,
+  "recall": 1.0,
+  "f1": 0.8,
+  "accuracy": 0.9545454545454546
+}
+
+NLU constraint fields with FP/FN:
+{
+  "unresolved_entities.categories": {
+    "tp": 0,
+    "tn": 0,
+    "fp": 1,
+    "fn": 0,
+    "precision": 0.0,
+    "recall": null,
+    "f1": null,
+    "accuracy": 0.0
+  }
+}
+
+DM comparison: FAILED
+DM failure paths:
+- action: expected 'recommend', actual 'clarification'
+- requested_count: expected 5, actual None
+
+NLG output excerpt:
+Не знайшов категорію «проза» в базі. Можливо, ви мали на увазі: «Історична проза», «Біографічна проза», «Воєнна проза», «Дитяча українська проза та поезія», «Класична проза»?
+
+========================================================================================
+SCENARIO Independent searches reset earlier filters
+ID: S55_new_search_resets_filters
+
+> TURN 3
+User: Хочу книжку про війну, пам'ять і втрату
+
+NLU comparison: FAILED
+NLU failure paths:
+- semantic_query.text: expected "про війну, пам'ять і втрату", actual "війна, пам'ять і втрата"
+
+Expected NLU summary:
+{
+  "intent": "recommend_book",
+  "semantic_query": {
+    "text": "про війну, пам'ять і втрату"
+  }
+}
+
+Actual NLU summary:
+{
+  "intent": "recommend_book",
+  "semantic_query": {
+    "text": "війна, пам'ять і втрата"
+  }
+}
+
+NLU constraint metrics for this turn:
+{
+  "tp": 0,
+  "tn": 21,
+  "fp": 1,
+  "fn": 1,
+  "precision": 0.0,
+  "recall": 0.0,
+  "f1": null,
+  "accuracy": 0.9130434782608695
+}
+
+NLU constraint fields with FP/FN:
+{
+  "semantic_query.text": {
+    "tp": 0,
+    "tn": 0,
+    "fp": 1,
+    "fn": 1,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": null,
+    "accuracy": 0.0
+  }
+}
+
+NLG output excerpt:
+Знайдено 23 книг. Покажи 5 із них.
+
+1. Хіба ревуть воли, як ясла повні? — Панас Мирний  
+Коротко чому може зацікавити: класична українська проза XIX–поч. XX ст. (видавництво Кондор, серія Кольорова серія). Якщо ви шукаєте історичну перспективу та хочете читати відому класичну літературу українського реалізму — ця книга підходить. (Опис у базі відсутній.)
+
+2. У присутності ангела — Володимир Нікітін "Африканич"  
+Коротко чому може зацікавити: поєднує ліричну любовну й духовну тематику та сучасну прозу з поезією (видавництво Колесо Життя, 2024). Підійде читачеві, який хоче емоційно-духовні роздуми в м’якій, поетичній формі. (Опис у базі відсутній.)
+
+3. Скарбниця пам’яті — Олександр Неалов  
+Коротко чому може зацікавити: у назві і категорії (біографічна проза, сучасна проза) явно присутня тема пам’яті; видавництво Арт Економі, серія "Життя як воно є". Якщо вас цікавлять спогади, біографічні наративи й питання збереження пам’яті — ця книжка найближча за тематикою. (Опис у базі відсутній.)
+
+4. Обірвана струна — Ніна Фіалко  
+Коротко чому може зацікавити: категорія — сучасна та воєнна проза (видавництво Навчальна книга - Богдан, 2022). Це прямий варіант для читача, який шукає художні тек
+...[truncated]
+
+========================================================================================
+SCENARIO Book focus, contextual author, and author novelty
+ID: S58_book_author_context_and_novelty
+
+> TURN 2
+User: Хто її автор?
+
+NLU comparison: FAILED
+NLU failure paths:
+- structured_constraints.authors: expected ['Пантелеймон Куліш'], actual []
+
+Expected NLU summary:
+{
+  "intent": "author_query",
+  "books": [
+    "Чорна рада"
+  ],
+  "structured_constraints": {
+    "authors": [
+      "Пантелеймон Куліш"
+    ]
+  }
+}
+
+Actual NLU summary:
+{
+  "intent": "author_query",
+  "books": [
+    "Чорна рада"
+  ]
+}
+
+NLU constraint metrics for this turn:
+{
+  "tp": 1,
+  "tn": 20,
+  "fp": 0,
+  "fn": 1,
+  "precision": 1.0,
+  "recall": 0.5,
+  "f1": 0.6666666666666666,
+  "accuracy": 0.9545454545454546
+}
+
+NLU constraint fields with FP/FN:
+{
+  "structured_constraints.authors": {
+    "tp": 0,
+    "tn": 0,
+    "fp": 0,
+    "fn": 1,
+    "precision": null,
+    "recall": 0.0,
+    "f1": null,
+    "accuracy": 0.0
+  }
+}
+
+NLG output excerpt:
+Автор — Пантелеймон Куліш.
+
+Коротко про автора:
+- Повне ім'я: Пантелеймон Куліш. Дата народження: 7 серпня 1819 р.
+- Значний внесок у розвиток української культури та мови; автор різножанрових публікацій (історичні книги, оповідання, повісті, поезія, навчальна література, статті). Був активним діячем українофільського руху, неодноразово піддавався переслідуванням і засланням, але не припинив творчої і просвітницької діяльності.
+- У базі міститься 105 його творів.
+
+Приклади книг у базі:
+- Чорна Рада (електронна, 2015) — історичний роман про події після Чорної ради 1663 року.
+- Михайло Чарнишенко, або Україна вісімдесят років тому (паперова, Vivat Класика, 2024) — перший історичний пригодницький роман Куліша.
+- Пантелеймон Куліш. Повне зібрання творів. Переклади і переспіви. Том 1 (паперова, Критика, 2020) — переклади Шекспіра (Отелло, Троїл та Крессида, Комедія помилок).
+- Класична українська література. Книги для дітей. 7 клас (електронна, 2020).
+
+Скажіть, хочете докладнішу довідку про одного з цих творів або інші його книги?
+
+========================================================================================
+SCENARIO Default and explicit recommendation-count boundaries
+ID: S62_count_and_nlg_boundaries
+
+> TURN 3
+User: Порадь 6 книг про війну і пам'ять
+
+NLU comparison: FAILED
+NLU failure paths:
+- semantic_query.text: expected "про війну і пам'ять", actual "війна і пам'ять"
+
+Expected NLU summary:
+{
+  "intent": "recommend_book",
+  "requested_count": 6,
+  "semantic_query": {
+    "text": "про війну і пам'ять"
+  }
+}
+
+Actual NLU summary:
+{
+  "intent": "recommend_book",
+  "requested_count": 6,
+  "semantic_query": {
+    "text": "війна і пам'ять"
+  }
+}
+
+NLU constraint metrics for this turn:
+{
+  "tp": 1,
+  "tn": 20,
+  "fp": 1,
+  "fn": 1,
+  "precision": 0.5,
+  "recall": 0.5,
+  "f1": 0.5,
+  "accuracy": 0.9130434782608695
+}
+
+NLU constraint fields with FP/FN:
+{
+  "semantic_query.text": {
+    "tp": 0,
+    "tn": 0,
+    "fp": 1,
+    "fn": 1,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": null,
+    "accuracy": 0.0
+  }
+}
+
+NLG output excerpt:
+Знайдено 29 книг. Покажи 6 із них.
+
+Ось 6 книг із запропонованих, які відповідають вашому запиту (перелік повністю відповідає блоку "Книги"):
+
+1. Хіба ревуть воли, як ясла повні? — Панас Мирний  
+   Чому може зацікавити: класична проза української літератури (літ. XIX — поч. XX ст.), видання українською — підійде тим, хто шукає класику та історичний літературний контекст.
+
+2. Скарбниця пам’яті — Олександр Неалов  
+   Чому може зацікавити: за категоріями — біографічна та сучасна проза; назва й жанр вказують на фокус на спогадах/пам’яті, тож підходить тим, хто шукає тексти про пам’ять у біографічному форматі.
+
+3. Пор'ядна львівська пані — Люба Клименко  
+   Чому може зацікавити: сучасна проза з еротичним компонентом, улюблена читачами (категорія "Вибір читачів"), електронне видання — для тих, хто шукає сучасні, інтимні історії та популярну прозу.
+
+4. У присутності ангела — Володимир Нікітін "Африканич"  
+   Чому може зацікавити: поєднання лірики, духовної тематики та сучасної прози/поезії — варіант для читачів, які цінують лірично-духовні роздуми у сучасному оформленні.
+
+5. Кайдашева сім’я — Іван Нечуй  
+   Чому може зацікавити: класична українська проза (літ. XIX — поч. XX ст.), від
+...[truncated]
+
+========================================================================================
+SCENARIO Progressive structured refinement remains one search
+ID: S64_progressive_filter_refinement
+
+> TURN 5
+User: Покажи 2
+
+NLU comparison: FAILED
+NLU failure paths:
+- structured_constraints.languages: expected [], actual ['Українська']
+- structured_constraints.periods: expected [], actual ['Сучасна література']
+- structured_constraints.types: expected [], actual ['Електронна']
+- unresolved_entities.categories: expected [], actual ['Фентезі']
+
+Expected NLU summary:
+{
+  "intent": "clarification_answer",
+  "requested_count": 2
+}
+
+Actual NLU summary:
+{
+  "intent": "clarification_answer",
+  "requested_count": 2,
+  "structured_constraints": {
+    "languages": [
+      "Українська"
+    ],
+    "periods": [
+      "Сучасна література"
+    ],
+    "types": [
+      "Електронна"
+    ]
+  },
+  "unresolved_entities": {
+    "categories": [
+      "Фентезі"
+    ]
+  }
+}
+
+NLU constraint metrics for this turn:
+{
+  "tp": 1,
+  "tn": 17,
+  "fp": 4,
+  "fn": 0,
+  "precision": 0.2,
+  "recall": 1.0,
+  "f1": 0.33333333333333337,
+  "accuracy": 0.8181818181818182
+}
+
+NLU constraint fields with FP/FN:
+{
+  "structured_constraints.languages": {
+    "tp": 0,
+    "tn": 0,
+    "fp": 1,
+    "fn": 0,
+    "precision": 0.0,
+    "recall": null,
+    "f1": null,
+    "accuracy": 0.0
+  },
+  "structured_constraints.periods": {
+    "tp": 0,
+    "tn": 0,
+    "fp": 1,
+    "fn": 0,
+    "precision": 0.0,
+    "recall": null,
+    "f1": null,
+    "accuracy": 0.0
+  },
+  "structured_constraints.types": {
+    "tp": 0,
+    "tn": 0,
+    "fp": 1,
+    "fn": 0,
+    "precision": 0.0,
+    "recall": null,
+    "f1": null,
+    "accuracy": 0.0
+  },
+  "unresolved_entities.categories": {
+    "tp": 0,
+    "tn": 0,
+    "fp": 1,
+    "fn": 0,
+    "precision": 0.0,
+    "recall": null,
+    "f1": null,
+    "accuracy": 0.0
+  }
+}
+
+DM comparison: FAILED
+DM failure paths:
+- action: expected 'recommend', actual 'clarification'
+- requested_count: expected 2, actual None
+
+Recommendation comparison: FAILED
+Recommendation failure paths:
+- recommendations: expected 'a recommendation list', actual None
+
+Expected DM summary:
+{
+  "action": "recommend",
+  "requested_count": 2
+}
+
+Actual DM summary:
+{
+  "action": "clarification",
+  "message": "Не знайшов категорію «Фентезі» в базі. Можливо, ви мали на увазі: «Фентезі», «Історичне фентезі», «Гумористичне фентезі», «Добірне романтичне фентезі», «Добірне українське фентезі та фантастика»?",
+  "too_many_results": false,
+  "recommendation_count": 0,
+  "pending_action": "resolve_metadata",
+  "pending_slots": [
+    "categories"
+  ],
+  "pending_candidates": {
+    "categories": [
+      "Фентезі",
+      "Історичне фентезі",
+      "Гумористичне фентезі",
+      "Добірне романтичне фентезі",
+      "Добірне українське фентезі та фантастика"
+    ]
+  },
+  "payload.unresolved_entities": {
+    "categories": [
+      "Фентезі"
+    ]
+  }
+}
+
+NLG output excerpt:
+Не знайшов категорію «Фентезі» в базі. Можливо, ви мали на увазі: «Фентезі», «Історичне фентезі», «Гумористичне фентезі», «Добірне романтичне фентезі», «Добірне українське фентезі та фантастика»?
+
+========================================================================================
+SCENARIO Explain the latest recommendation list
+ID: S69_supported_recommendation_explanation
+
+> TURN 1
+User: Порадь 3 книги про дружбу і дорослішання
+
+NLU comparison: FAILED
+NLU failure paths:
+- structured_constraints.categories: expected [], actual ['Дружба', 'Книги про дорослішання для дітей', 'Coming of age: романи про дорослішання']
+- semantic_query.text: expected 'про дружбу і дорослішання', actual None
+
+Expected NLU summary:
+{
+  "intent": "recommend_book",
+  "requested_count": 3,
+  "semantic_query": {
+    "text": "про дружбу і дорослішання"
+  }
+}
+
+Actual NLU summary:
+{
+  "intent": "recommend_book",
+  "requested_count": 3,
+  "structured_constraints": {
+    "categories": [
+      "Дружба",
+      "Книги про дорослішання для дітей",
+      "Coming of age: романи про дорослішання"
+    ]
+  }
+}
+
+NLU constraint metrics for this turn:
+{
+  "tp": 1,
+  "tn": 19,
+  "fp": 3,
+  "fn": 1,
+  "precision": 0.25,
+  "recall": 0.5,
+  "f1": 0.3333333333333333,
+  "accuracy": 0.8333333333333334
+}
+
+NLU constraint fields with FP/FN:
+{
+  "structured_constraints.categories": {
+    "tp": 0,
+    "tn": 0,
+    "fp": 3,
+    "fn": 0,
+    "precision": 0.0,
+    "recall": null,
+    "f1": null,
+    "accuracy": 0.0
+  },
+  "semantic_query.text": {
+    "tp": 0,
+    "tn": 0,
+    "fp": 0,
+    "fn": 1,
+    "precision": null,
+    "recall": 0.0,
+    "f1": null,
+    "accuracy": 0.0
+  }
+}
+
+DM comparison: FAILED
+DM failure paths:
+- retrieval_type: expected 'semantic', actual 'hybrid'
+
+NLG output excerpt:
+Знайдено 17 книг. Покажи 3 із них.
+
+1. Потяг — Людмила Колб  
+   Чому може зацікавити: сучасна підліткова проза про болісне дорослішання однієї дівчини — питання тілесності, сорому, дружби та перше кохання. Підійде, якщо шукаєте інтенсивну внутрішню пройдену й реалістичний YA-погляд (паперова, укр., Віхола, 2024, 384 с.).
+
+2. Іzоляція — Марія Чащіна та ін. (збірка)  
+   Чому може зацікавити: збірка оповідань і малюнків, що показують ізоляцію й дорослішання очима підлітків і юних дорослих під час пандемії — підходить, якщо цікавлять різні перспективи та короткі історії про прийняття нової реальності (паперова, укр., Ранок, 2021, 288 с.).
+
+3. Гірашки — Вікторія Климчук  
+   Чому може зацікавити: атмосферний роман про літо в селі (2000 р.), дружбу між дівчатами та трагічну подію, яка змушує підлітків швидко дорослішати — сильний сюжет про виняткові переживання й внутрішні зміни (паперова, укр., Віхола, 2026, 504 с., тверда палітурка).
+
+Ви віддаєте перевагу підлітковій (YA) прозі чи хотіли б також варіанти для дорослої аудиторії?
+
+========================================================================================
+SCENARIO Combined series publisher year and page filters
+ID: S70_undercovered_structured_slots
+
+> TURN 2
+User: Знайди 3 книги із серії Сучасна проза України видавництва Фабула, видані від 2018 до 2024 року, обсягом від 200 до 600 сторінок
+
+NLU comparison: FAILED
+NLU failure paths:
+- structured_constraints.categories: expected [], actual ['Сучасна проза']
+
+Expected NLU summary:
+{
+  "intent": "recommend_book",
+  "requested_count": 3,
+  "structured_constraints": {
+    "series": [
+      "Сучасна проза України"
+    ],
+    "publishers": [
+      "Фабула"
+    ],
+    "year_from": 2018,
+    "year_to": 2024,
+    "pages_min": 200,
+    "pages_max": 600
+  }
+}
+
+Actual NLU summary:
+{
+  "intent": "recommend_book",
+  "requested_count": 3,
+  "structured_constraints": {
+    "categories": [
+      "Сучасна проза"
+    ],
+    "series": [
+      "Сучасна проза України"
+    ],
+    "publishers": [
+      "Фабула"
+    ],
+    "year_from": 2018,
+    "year_to": 2024,
+    "pages_min": 200,
+    "pages_max": 600
+  }
+}
+
+NLU constraint metrics for this turn:
+{
+  "tp": 7,
+  "tn": 14,
+  "fp": 1,
+  "fn": 0,
+  "precision": 0.875,
+  "recall": 1.0,
+  "f1": 0.9333333333333333,
+  "accuracy": 0.9545454545454546
+}
+
+NLU constraint fields with FP/FN:
+{
+  "structured_constraints.categories": {
+    "tp": 0,
+    "tn": 0,
+    "fp": 1,
+    "fn": 0,
+    "precision": 0.0,
+    "recall": null,
+    "f1": null,
+    "accuracy": 0.0
+  }
+}
+
+NLG output excerpt:
+Знайдено 16 книг. Покажи 3 із них.
+
+1) Патерн — Володимир Єшкілєв  
+Тип: Паперова; Мова: Українська; Видавництво: Фабула; Серія: Сучасна проза України; Рік: 2021; Сторінок: 208  
+Чому може зацікавити: сучасний роман про закулісні лабіринти шоу‑бізнесу — для тих, хто любить інтригу, критичний погляд на індустрію розваг і компактний наклад у твердій палітурці.
+
+2) Лють — Євген Стеблівський  
+Тип: Електронна; Мова: Українська; Видавництво: Фабула; Серія: Сучасна проза України; Рік: 2023; Сторінок: 336  
+Чому може зацікавити: масштабна воєнна сага про події під Києвом і на півдні, з реальними свідченнями оборони—підходить тим, хто шукає правдиву та емоційно насичену прозу про сучасну війну.
+
+3) Мертві стукають — Вікторія Дудик  
+Тип: Електронна; Мова: Українська; Видавництво: Фабула; Серія: Сучасна проза України; Період: Сучасна література; Рік: 2023; Сторінок: 336  
+Чому може зацікавити: емоційно насичена родинна сага з регіональним колоритом (бойківчанка, Захід–Схід), для читачів, які цінують душевні драми та містичні зв’язки між героями.
+
+Що важливіше для вас при виборі: тема книги (тема/жанр) чи формат (паперова/електронна)?
+
+========================================================================================
+SCENARIO Multiple supported semantic searches
+ID: S71_semantic_query_variety
+
+> TURN 1
+User: Порадь 5 книг про дружбу та дорослішання
+
+NLU comparison: FAILED
+NLU failure paths:
+- structured_constraints.categories: expected [], actual ['Дружба', 'Книги про дорослішання для дітей', 'Coming of age: романи про дорослішання']
+- semantic_query.text: expected 'про дружбу та дорослішання', actual None
+
+Expected NLU summary:
+{
+  "intent": "recommend_book",
+  "requested_count": 5,
+  "semantic_query": {
+    "text": "про дружбу та дорослішання"
+  }
+}
+
+Actual NLU summary:
+{
+  "intent": "recommend_book",
+  "requested_count": 5,
+  "structured_constraints": {
+    "categories": [
+      "Дружба",
+      "Книги про дорослішання для дітей",
+      "Coming of age: романи про дорослішання"
+    ]
+  }
+}
+
+NLU constraint metrics for this turn:
+{
+  "tp": 1,
+  "tn": 19,
+  "fp": 3,
+  "fn": 1,
+  "precision": 0.25,
+  "recall": 0.5,
+  "f1": 0.3333333333333333,
+  "accuracy": 0.8333333333333334
+}
+
+NLU constraint fields with FP/FN:
+{
+  "structured_constraints.categories": {
+    "tp": 0,
+    "tn": 0,
+    "fp": 3,
+    "fn": 0,
+    "precision": 0.0,
+    "recall": null,
+    "f1": null,
+    "accuracy": 0.0
+  },
+  "semantic_query.text": {
+    "tp": 0,
+    "tn": 0,
+    "fp": 0,
+    "fn": 1,
+    "precision": null,
+    "recall": 0.0,
+    "f1": null,
+    "accuracy": 0.0
+  }
+}
+
+DM comparison: FAILED
+DM failure paths:
+- retrieval_type: expected 'semantic', actual 'hybrid'
+
+NLG output excerpt:
+Знайдено 17 книг. Покажи 5 із них.
+
+1. Потяг — Людмила Колб  
+   Чому може зацікавити: Категорії включають Coming of age і підліткову прозу; книга описує внутрішнє дорослішання Лесі, її тілесність, сором, дружбу та перше кохання — підходить, якщо шукаєте гостру, сучасну історію переходу від підлітковості до дорослості. (Видавництво Віхола, 2024, 384 с.)
+
+2. Іzоляція — Марія Чащіна та ін.  
+   Чому може зацікавити: Збірка оповідань про пандемію очима підлітків і юних дорослих; теми прийняття, втечі від себе та нових усвідомлень переплітаються з переживаннями й взаєминами — корисно, якщо хочете різні голоси про дорослішання в екстремальних умовах. (Ранок, 2021, 288 с.)
+
+3. Гірашки — Вікторія Климчук  
+   Чому може зацікавити: Історія про літнє дитяче товариство в селі та трагедію, яка змушує персонажів швидко подорослішати; сильний акцент на дружбі, провинах і внутрішніх переживаннях підлітків. (Віхола, 2026, 504 с.)
+
+4. Цього літа в Барселоні — Тетяна Стрижевська  
+   Чому може зацікавити: Романтична роуд-історія про студентську четвірку друзів, їхню мрію й пригоди, у яких випробовується дружба — легше, пригодницьке читання про випробування стосунків. (Видавництво Старого Лева, сері
+...[truncated]
+
+> TURN 2
+User: Хочу 5 книг для затишного зимового читання
+
+NLU comparison: FAILED
+NLU failure paths:
+- structured_constraints.categories: expected [], actual ['Затишне зимове читання']
+- semantic_query.text: expected 'затишне зимове читання', actual None
+
+Expected NLU summary:
+{
+  "intent": "recommend_book",
+  "requested_count": 5,
+  "semantic_query": {
+    "text": "затишне зимове читання"
+  }
+}
+
+Actual NLU summary:
+{
+  "intent": "recommend_book",
+  "requested_count": 5,
+  "structured_constraints": {
+    "categories": [
+      "Затишне зимове читання"
+    ]
+  }
+}
+
+NLU constraint metrics for this turn:
+{
+  "tp": 1,
+  "tn": 19,
+  "fp": 1,
+  "fn": 1,
+  "precision": 0.5,
+  "recall": 0.5,
+  "f1": 0.5,
+  "accuracy": 0.9090909090909091
+}
+
+NLU constraint fields with FP/FN:
+{
+  "structured_constraints.categories": {
+    "tp": 0,
+    "tn": 0,
+    "fp": 1,
+    "fn": 0,
+    "precision": 0.0,
+    "recall": null,
+    "f1": null,
+    "accuracy": 0.0
+  },
+  "semantic_query.text": {
+    "tp": 0,
+    "tn": 0,
+    "fp": 0,
+    "fn": 1,
+    "precision": null,
+    "recall": 0.0,
+    "f1": null,
+    "accuracy": 0.0
+  }
+}
+
+DM comparison: FAILED
+DM failure paths:
+- retrieval_type: expected 'semantic', actual 'hybrid'
+
+NLG output excerpt:
+Знайдено 16 книг. Покажи 5 із них.
+
+1. Проєкт "Різдвяні янголи" — Марія Каменська  
+Чому може зацікавити: збірка зимових оповідань у жанрах романтичної комедії та сучасної прози, яка підкреслює ідею маленьких див і теплих людських вчинків — затишний варіант для святкового читання (укр., 2023, 208 с., тверда).
+
+2. Тев’є-молочар — Шолом  
+Чому може зацікавити: класична збірка оповідань про життя в штетлі з гумором і філософськими нотами; підходить, якщо хочете теплі, місцями сумні історії про сім’ю, віру і стійкість (укр., вид. #книголав, серія "Золота Полиця", 2018, 160 с., тверда).
+
+3. Слуга з Добромиля — Галина Пагутяк  
+Чому може зацікавити: фентезійно-історична проза з елементами магії (дхампір, 700‑літня повість) і нашаруванням часу — для тих, хто шукає містичну, багатошарову атмосферу зимового читання; лауреат Шевченківської премії (укр., вид. "Ще одну сторінку", 2024, 320 с., тверда).
+
+4. Босоніж на оливі — Таіс Золотковська  
+Чому може зацікавити: сучасний роман про повернення до себе, відновлення стосунків і любові; підійде тим, хто хоче теплу, життєствердну історію з жіночою героїнею (укр., вид. 21, 2023, 353 с., тверда).
+
+5. Кутя-челендж та інші різдвяні оповідання — Андр
+...[truncated]
